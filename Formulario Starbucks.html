@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Formulario de Suscripcion</title>
+	
+	<link href="estilos.css" rel="stylesheet" type="text/css">
+</head>
+
+<body class="Body-form">
+	
+	<div id="Form"><form class="Form-box">
+		
+		<h1 class="Titulo">Registrate</h1>
+		
+	<label class="etiqueta" for="Nombre">Nombre</label><br>
+		
+	<input class="Cajita" type="text" placeholder="Digite su nombre y apellidos" id="Nombre" name="Nombre"><br>
+	
+		<label class="etiqueta" for="Correo">Correo</label><br>
+		
+	<input class="Cajita" type="email" placeholder="Digite su correo" id="Correo" name="Correo"><br>
+		
+	<label class="etiqueta" for="Numero">Número</label><br>
+		
+		<input class="Cajita" type="text" placeholder="Digite su numero telefonico" id="Numero" name="Numero"><br>
+		
+	<label class="etiqueta2" for="Cumpleaños">Cumpleaños </label>
+		
+		<input class="Cajita2" type="date" name="Cumpleaños" id="Cumpleaños"><br>
+		
+	<br><h3 class="etiqueta3" >Sexo</h3>
+	
+	<div class="Sexo">
+	<label for="F">F</label><input type="radio" value="F" name="Size" id="F">
+		
+	<label for="M">M</label><input type="radio" value="M" name="Size" id="M"></div>	
+		
+		<br><h3 class="Ubicacion">Dónde estás ubicado/a</h3>
+		
+	<select class="Cajita2" name="Ubicacion">
+		<option>Santo Domingo, Distrito Nacional</option>
+		<option>Santo Domingo Norte</option>
+		<option>Santo Domingo Este</option>
+		<option>Santo Domingo Oeste</option>
+		</select><br> 
+		
+	<div class="select">
+	<input type="checkbox" value="Le gustaria recibir avisos y noticias sobre nuestros eventos y promociones." name="Size" id="Le gustaria recibir avisos y noticias sobre nuestros eventos y promociones.">
+		
+	<label for="F">Le gustaria recibir avisos y noticias sobre <br>nuestros eventos y promociones.</label><br><br>
+		
+	<input type="checkbox" value="Al marcar esta casilla, acepta nuestra condiciones de servicio." name="Size" id="Al marcar esta casilla, acepta nuestra condiciones de servicio.">
+		
+	<label for="M">Al marcar esta casilla acepta nuestra condiciones de servicio.</label><br></div>
+		
+	<div class="button">
+	<input type="Button" value="Guardar">
+	<input type="Button" value="Borrar">
+	<input type="submit" value="Enviar" formtarget="_blank">
+	<a href="index.html"><input type="button" value="Volver" formtarget="_blank"></a></div>	
+	</form></div>
+</body>
+</html>

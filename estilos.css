@@ -1,0 +1,216 @@
+*{padding: 0px; margin: 0px;}
+
+#Contenedor-principal {background: #CFCABE; width: 900px; margin: auto; height: auto;}
+
+#menu {
+    background: #FFFFFF;
+    height: 104px;
+    position: fixed;
+    width: 900px;
+    z-index: 1000; box-shadow: 0px 3px 20px rgba(0,0,0,0.15)}
+
+#articulo1 {background: #FFFFFF; height: 620px;}
+#articulo2 {background: #FFFFFF; height: 710px;}
+#articulo3 {background: #006439; height: 450px;}
+#articulo4 {background: #FFFFFF; height: 1200px;}
+#Articulo5  {background: #F7F0E4; height: 1200px;}
+
+.logo {width: 62px; position: relative; top: 18px; left: 37px;}
+.logo3 {width: 170px; margin-left: auto; margin-right: auto; display: block; position: relative; bottom: 1020px;  z-index: 900;}
+.CUADRO {width: 900px; height: 620px; background: #624b30; position: relative; bottom: 625px; opacity: 50%;}
+
+.Phrase {text-align: center; font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; font-size: 35px; margin-left: auto; margin-right: auto; position: relative; bottom: 1000px; display: block; color: #FFFFFF; letter-spacing: 0.5px}
+
+#menu a:link {color: #000000; margin-right: 15px;}
+#menu a:visited {color: #006439;}
+#menu a:hover {color: #006439; border-bottom: #006439 solid thick; }
+
+#menu a {text-decoration: none; padding: 10px; position: relative; left: 300px; top: 30px; font-family: "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; vertical-align: top; display: inline-block; font-size: 20px; text-transform: uppercase; padding-bottom: 38px;}
+
+.imgpie {width: 40px; position: fixed;
+    bottom: 60px;
+    left: 50%;
+    transform: translateX(390px); 
+    z-index: 9999;
+    margin: 0;
+    right: auto;
+    top: auto;}
+
+#footer {background: #1B510D; height: 100px; width: 900px; bottom: 0px;}
+
+img {width: 900px;}
+.img1 {width: 935px;}
+
+#contenedor {width: 900px; overflow: hidden; padding-top: 95px;}
+#contenedor ul {list-style: none; width: 4535px; display: flex;
+
+	animation: slide 20s infinite alternate;}
+
+@keyframes slide {0% {margin-left: 0px;}
+	5% {margin-left: 0px;}
+	
+	15% {margin-left: -935px;}
+	20% {margin-left: -935px;}
+
+	35% {margin-left: -1835px;}
+	40% {margin-left: -1835px;}
+	
+	55% {margin-left: -2735px;}
+	60% {margin-left: -2735px;}
+	
+	75% {margin-left: -3635px;}
+	80% {margin-left: -3635px;}
+	
+	95% {margin-left: -4535px;}
+	100% {margin-left: -4535px;}
+	
+}
+
+.Title {text-align: center; font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; font-size: 40px; padding-top: 50px; width: 280px; margin-left: auto;  margin-right: auto;}
+
+.Baseline {font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; font-size: 18px; text-align: center; width: 310px; margin-left: auto;  margin-right: auto; margin-top: 10px; margin-bottom: -10px; font-weight: 100;}
+
+.Caja1 {display: inline-flex; flex-direction: column; align-items: center; margin: 88px; vertical-align: top;}
+
+.pic1 {width: 150px; border-radius: 100px; transition-property: all; transition-duration: 1s;}
+.pic1:hover {width: 180px;}
+
+.Subtitulo {font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; font-size: 20px; text-align: center; margin-top: 20px;}
+
+.Descripcion { font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; font-size: 13px; text-align: center; width: 180px; margin-top: 15px;}
+
+.Caja2 {display: inline-flex; flex-direction: column; align-items: center; margin-left: auto;  margin-right: auto; vertical-align: top; margin-top: 88px;}
+
+.Descripcion2 { font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; font-size: 13px; text-align: center; width: 180px; margin-top: 15px;}
+
+.Caja3 {display: inline-flex; flex-direction: column; align-items: center; margin: 88px; vertical-align: top;}
+
+.Button1 {border: #000000; border-radius: 70px; width: 130px; text-align: center; padding: 7px; font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; font-weight: 500; background: #000000; color: #FFFFFF; font-size: 17px; margin-top: 35px; text-decoration: none;}
+
+.Button2 {border: #000000; border-radius: 70px; width: 130px; text-align: center; padding: 7px; font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; font-weight: 500; background: #000000; color: #FFFFFF; font-size: 17px; margin-top: 50px; text-decoration: none;}
+
+.Button1:hover {background: #006439;}
+.Button2:hover {background: #006439;}
+
+#Seccion1 {animation-name: Section1; animation-duration: 2.5s; animation-timing-function: ease-out; position: relative; animation-fill-mode: forwards;  animation-timeline: view(); animation-range: entry 10% cover 50%;}
+
+@keyframes Section1 {
+	0% {opacity: 0%; transform: translateY(280px);}
+	100% {opacity: 100%; transform: translateY(0 px);}
+}
+
+.Subtitulo2 {font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; color: #f7f0e4; font-size: 35px; margin-bottom: 5px;}
+
+.Descripcion3 {font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; font-size: 13px; width: 300px; margin-top: 10px; color:#f7f0e4; line-height: 17px; text-align: justify;}
+
+.Caja4 {width: 350px; margin-left: 60px; display: inline-flex; flex-direction: column; margin-top: 45px;}
+
+.Fan-img {width: 415px; display: inline-flex; margin-top: 90px; height: 250px; margin-left: 5px; vertical-align: top; border-radius: 150px; box-shadow: 0px 3px 15px rgba(0,0,0,0.10);}
+
+.Button3 {border: #F7F0E4 solid thin; border-radius: 70px; width: 110px; text-align: center; padding: 4px; font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; color: #f7f0e4; font-size: 14px; margin-top: 25px; text-decoration: none;}
+
+#Seccion2 {animation-name: Section2; animation-duration: 2.5s; animation-timing-function: ease-out; position: relative; animation-fill-mode: forwards; animation-timeline: view(); animation-range: entry 10% cover 50%;}
+
+@keyframes Section2 {
+	0% {opacity: 0%; transform: translateY(250px);}
+	100% {opacity: 100%; transform: translateY(0 px);}
+	
+}
+
+.Logo2 {width: 130px; margin-left: auto; margin-right: auto; display: block; padding-top: 65px;}
+
+.Subtitulo3 {font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; color: #000000; font-size: 50px; margin-bottom: 5px; margin-top: 25px; text-align: center; width: 600px; margin-left: auto; margin-right: auto; word-spacing: 2px; letter-spacing: 0.5px;}
+
+.Descripcion4 {font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; font-size: 15px; width: 390px; margin-top: 20px; color: #000000; text-align: center; margin-left: auto; margin-right: auto; line-height: 1.15;}
+
+.Button4 {border: #000000; border-radius: 70px; width: 140px; text-align: center; padding: 7px; font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; font-weight: 500; background: #000000; color: #FFFFFF; font-size: 16px; text-decoration: none; margin-top: 40px; margin-left: auto; margin-right: auto; display: block;}
+
+.Button4:hover {background: #006439;}
+
+.video {width: 500px;height: 280px; display: inline-flex; flex-direction: row;}
+
+.map {width: 250px; height: 280px; display: inline-flex; flex-direction: row;}
+
+.Caja-multi {margin-top: 120px; margin-left: auto; margin-right: auto; display: block; width: 760px;}
+
+#seccion4 {animation-name: Section4; animation-duration: 2.5s; animation-timing-function: ease-out; position: relative; animation-fill-mode: forwards; animation-timeline: view(); animation-range: entry 10% cover 50%;}
+
+@keyframes Section4 {
+	0% {opacity: 0%; transform: translateY(250px);}
+	100% {opacity: 100%; transform: translateY(0 px);}}
+	
+#Form {width: 550px; border: solid #FFFFFF; border-radius: 20px; margin-left: auto; margin-right: auto; background: #FFFFFF; box-shadow: 0px 1px 20px rgba(0,0,0,0.5); margin-top: 80px; margin-bottom: 80px;}
+
+.Cajita {width: 300px; height: 40px; border-radius: 10px; margin-bottom: 20px; margin-left: 120px; margin-top: 5px; text-align: center;}
+
+.etiqueta {margin-left: 125px; font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif"; font-size: 15px; color: #006241;}
+
+.Titulo {font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif"; text-transform: uppercase; font-size: 40px; text-align: center; margin-bottom: 10px; padding: 40px; color: #006241;}
+
+.etiqueta2 {margin-left: 125px; font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif"; font-size: 15px; color: #006241;}
+
+.Cajita2 {width: 300px; height: 40px; border-radius: 10px; margin-bottom: 20px; margin-left: 120px; margin-top: 5px; text-align: center;}
+
+.Sexo {text-align: center; font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif"; font-size: 15px; color: #006241; word-spacing: 5px; letter-spacing: 10px;}
+
+.etiqueta3 {font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif"; font-size: 20px; color: #006241; text-align: center; margin-bottom: 20px;}
+
+.Ubicacion {text-align: center; font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif"; font-size: 15px; color: #006241; margin-bottom: 10px; margin-top: 15px;}
+
+.select {text-align: center; font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif"; font-size: 15px; color: #006241; margin-bottom: 10px; margin-top: 30px;}
+
+.button {margin-top: 60px; text-align: center; margin-bottom: 40px;}
+.button input {font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif"; height: 40px; padding: 10px; text-transform: uppercase; border-radius: 10px; background: #006241; border: #FFFFFF; color: #FFFFFF;}
+
+.Body-form {background: #006241;}
+
+#Footer {height: 152px; background: #006439; position:relative;}
+
+.Social {width: 35px; padding-right: 10px; transition: transform 0.5s ease;}
+.Social:hover {transform: scale(1.1)}
+
+.Social2 {width: 35px; padding-right: 10px; transition: transform 0.5s ease;}
+.Social2:hover {transform: scale(1.1)}
+
+.Social3 {width: 35px; padding-right: 10px; transition: transform 0.5s ease;}
+.Social3:hover {transform: scale(1.1)}
+
+.Social4 {width: 35px; transition: transform 0.5s ease;}
+.Social4:hover {transform: scale(1.1)}
+
+.Socials {width: 190px; margin-left: auto; margin-right: auto; position: relative; top: 55px;}
+
+.Derechos {font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; font-size: 12px; width: 210px; color: #F7F0E4 ; text-align: right; letter-spacing: 0.5px; position: relative; left: 615px; top: 20px;}
+
+.Button5 {border-radius: 70px; width: 85px; text-align: center; padding: 4px; font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; color: #f7f0e4; font-size: 13px; text-decoration: none; display: block; position: relative; bottom: 3px; border: #F7F0E4 solid thin;}
+
+.question {font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; font-size: 14px; width: 215px; color: #F7F0E4 ; letter-spacing: 0.5px; position: relative; bottom: 11px; left: 50px;}
+
+.correo {border-radius: 70px; width: 85px; text-align: center; padding: 4px; font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; color: #f7f0e4; font-size: 13px; text-decoration: none; display: block; position: relative; bottom: 3px; margin-right: 9px; border: #F7F0E4 solid thin;}
+
+.Form-ask {display: inline-flex; flex-direction: row; margin-left: 50px;}
+
+.Aviso {font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; font-size: 12px; width: 500px; margin-top: 70px; color: #000000; text-align: center; margin-left: auto; margin-right: auto; line-height: 1.5;}
+
+.Anuncio {width: 600px; margin-left: auto; margin-right: auto; display: block; margin-top: 100px; height: 190px; border: dashed #006439;}
+.Anuncio img {width: 100%; height: 100%;}
+
+.img0 {width: 400px; float: right; padding-top: 105px;}
+
+.Title0 {font-family: "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; font-size: 30px; padding-top: 250px; width: 800px; margin-left: auto;  margin-right: auto; text-transform: uppercase; letter-spacing: -1px;}
+
+.Title2 {font-family: "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; font-size: 70px; width: 800px; margin-left: auto;  margin-right: auto; text-transform: uppercase; padding-top: 5px; word-spacing: -4px; line-height: 1}
+
+.img2 {width: 500px; margin-top: 85px;}
+
+.Descripcion5 {font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; font-size: 17px; width: 310px; color: #000000; line-height: 1.15; position: relative; left: 545px; bottom: 500px;}
+
+.Button6 {border: #006439 thin solid; border-radius: 70px; width: 120px; text-align: center; padding: 6px; font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; font-weight: 600; color: #006439; font-size: 15px; text-decoration: none; display: block; position: relative; left: 545px; bottom: 475px;}
+
+.Button6:hover {background: #006439; color: #FFFFFF;}
+
+.Button7 {border: #006439 thin solid; border-radius: 70px; width: 60px; text-align: center; padding: 3px; font-family: "Tw Cen MT", "Tw Cen MT Condensed", "Tw Cen MT Condensed Extra Bold", Rockwell, "Rockwell Condensed", "Montserrat Alternates", Montserrat; font-weight: 600; color: #006439; font-size: 13px; text-decoration: none; display: block; position: relative; top: 235px;}
+
+.Button7:hover {background: #006439; color: #FFFFFF;}
+
+.Caja5 {position: relative; bottom: 20px; width: 400px; left: 50px;}
